@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 跨年時鐘</title>
+<meta name="theme-color" content="#070504">
+<link rel="icon" href="assets/bubble.webp" type="image/webp">
+<link rel="preload" href="fonts/display-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="bar" aria-label="控制">
+  <span class="tag" id="tag"></span>
+  <div class="ctl">
+    <button id="b-sound" type="button" aria-pressed="false">音效：關</button>
+    <button id="b-demo" type="button">彩排</button>
+    <button id="b-full" type="button">全螢幕</button>
+  </div>
+</nav>
+<main id="home">
+  <div class="art" aria-hidden="true">
+    <img class="a-glitch" data-d="6" src="assets/glitch.webp" alt="">
+    <img class="a-col c1" src="assets/column.webp" alt=""><img class="a-col c2" src="assets/column.webp" alt="">
+    <img class="p1" data-d="12" src="assets/peony.webp" alt="">
+    <img class="p2" data-d="18" src="assets/splat1.webp" alt="">
+    <svg class="a-wire" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#e8701f" stroke-width="3"><path d="M-10 210H90V300H210V250H330M-10 420H60V520H170V470H250V600H120V700H-10M1450 160H1350V240H1240V330H1330V410H1450M1450 560H1380V640H1260V740H1390V830H1450M210 300V380H300"/></svg>
+    <img class="a-thorn" data-d="26" src="assets/thorn.webp" alt="">
+    <img class="r1" data-d="34" src="assets/ribbon1.webp" alt=""><img class="r2" data-d="30" src="assets/ribbon2.webp" alt="">
+    <i class="line l1"></i><i class="line l2"></i>
+  </div>
+  <div id="minute" aria-hidden="true"></div>
+  <div class="title">
+    <span class="ghost g1" aria-hidden="true">2027</span><span class="ghost g2" aria-hidden="true">2027</span>
+    <h1 id="head"><span>距離</span><b>2027</b><span>還有</span></h1>
+  </div>
+  <div class="hero">
+    <div class="screen"><div id="count" role="timer" aria-label="倒數"></div><div id="ms"></div></div>
+    <img class="torn" src="assets/frame.webp" alt="" aria-hidden="true">
+  </div>
+  <p class="now"><span>台灣時間</span> <b id="now"></b></p>
+  <p class="sync" id="sync" aria-live="off">正在校時</p>
+</main>
+<div id="six7" aria-label="2026 7">202<em class="fire">6</em><em class="fire">7</em></div>
+<div id="final" aria-hidden="true"></div>
+<section id="show" hidden aria-label="2027 新年特效">
+  <canvas id="gl"></canvas><div id="props" aria-hidden="true"></div>
+  <div id="words"></div>
+  <div class="strip"><span id="s-name"></span><b id="s-clock"></b><span id="s-left"></span></div>
+</section>
+<footer id="credit"><img src="assets/commune-mark.svg" alt=""><b>福爾摩沙自閉大公社</b><span>作品</span></footer>
+<i class="grain" aria-hidden="true"></i>
+<div id="demo" hidden>彩排中，按 Esc 回到真正的時間</div>
+<script src="js/clock.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/fireworks.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/art.js"></script>
+<script src="js/show.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
