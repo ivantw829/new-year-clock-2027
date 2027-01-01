@@ -4,6 +4,8 @@
 
 網站是純靜態的 HTML、CSS 與 JavaScript，沒有相依套件，也不需要建置。由福爾摩沙自閉大公社製作。
 
+線上觀看：<https://ivantw829.github.io/new-year-clock-2027/>
+
 ![倒數畫面，中央以橘色大字顯示剩餘的時、分、秒與毫秒，下方是台灣時間](docs/countdown.jpg)
 
 | 第 4 幕：萬花筒 | 第 13 幕：霓虹地平線 |
@@ -24,7 +26,7 @@
 
 ## 使用方式
 
-需要 Python 3，以及支援 WebGL 2 的瀏覽器。
+用支援 WebGL 2 的瀏覽器開啟[線上版](https://ivantw829.github.io/new-year-clock-2027/)即可。要在自己的電腦上執行，需要 Python 3：
 
 ```bash
 git clone https://github.com/ivantw829/new-year-clock-2027.git
